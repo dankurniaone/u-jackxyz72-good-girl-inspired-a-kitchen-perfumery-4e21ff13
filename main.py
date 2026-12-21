@@ -1,12 +1,12 @@
 import os
 
 ENTRY = """Kitchen Good Girl inspired, 50g
-Bright flowers, coffee and cacao in the middle, warm sweet base below.
-Buy 10% dilutions in DPG (clear carrier), easy to weigh. Weigh into a dry glass bottle: almond accord 1.50g, coffee CO2 1.00g, tuberose absolute 2.00g, jasmine sambac absolute 2.00g, tonka bean absolute 1.00g, cacao absolute 1.00g, vanilla absolute 1.50g, then perfumer's alcohol 40.00g.
-Total 50.00g; 1.00g neat scent, soft 2% eau de toilette.
+Bright flowers over coffee and cacao, warm sweet base below.
+Buy 20% dilutions in DPG (clear carrier), easy to weigh. A 0.1g kitchen scale is enough; tare between additions. Weigh into a dry glass bottle in this order: vanilla absolute 3.50g, tonka bean absolute 1.00g, cacao absolute 1.50g, coffee CO2 1.50g, almond accord 2.00g, tuberose absolute 3.00g, jasmine sambac absolute 2.50g, then perfumer's alcohol 35.00g.
+Total 50.00g; 3.00g neat scent, light 6% eau de toilette.
 Almond accord only, never neat bitter almond oil. Obey supplier safety sheets and any lower IFRA leave-on limit, tonka especially.
-Vanilla and tonka first, flowers last, alcohol last and slowly. Cap, shake 1 minute, label with date. Keep dark 4 weeks, shake daily week one, then every 2-3 days. Rest 48 hours; coffee-filter into spray bottle if sediment.
-Patch test 1 drop of this 2% blend on inner elbow; wait 24 hours. Wash off and stop if it itches, burns or reddens. Flammable: keep from flames, eyes, broken skin, children and pets.
+Cap, shake 1 minute, label with date. Keep dark 4 weeks, shake daily week one, then every 2-3 days. Rest 48 hours; coffee-filter into spray bottle if sediment.
+Patch test 1 drop of this 6% blend on inner elbow; wait 24 hours. Wash off and stop if it itches, burns or reddens. Flammable: keep from flames, eyes, broken skin, children and pets.
 """
 
 
