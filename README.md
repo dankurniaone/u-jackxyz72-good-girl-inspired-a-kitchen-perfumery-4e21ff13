@@ -10,4 +10,4 @@ A small kitchen perfume recipe inspired by Carolina Herrera Good Girl. It uses o
 
 Run it with `python3 main.py`. It writes the recipe to `entry.txt`.
 
-The batch is 50.00g in total. The scent dilutions add up to 15.00g, added in this order: vanilla absolute 3.50g, tonka bean absolute 1.00g, cacao absolute 1.50g, coffee CO2 1.50g, almond accord 2.00g, tuberose absolute 3.00g and jasmine sambac absolute 2.50g, each bought at 20% in DPG. Perfumer's alcohol makes up the other 35.00g. That gives 3.00g neat scent in 50.00g, a light 6% eau de toilette. Cure it in the dark for 4 weeks and patch test before wearing.
+The batch is 50.00g in total. The scent dilutions add up to 10.00g: almond accord 1.50g, coffee CO2 1.00g, tuberose absolute 2.00g, jasmine sambac absolute 2.00g, tonka bean absolute 1.00g, cacao absolute 1.00g and vanilla absolute 1.50g, each bought at 10% in DPG. Perfumer's alcohol makes up the other 40.00g. That gives 1.00g neat scent in 50.00g, a soft 2% eau de toilette. Cure it in the dark for 4 weeks and patch test before wearing.
