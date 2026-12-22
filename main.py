@@ -1,18 +1,12 @@
 import os
 
-RECIPE = """Good Girl, inspired: two-jar kitchen EDP, 50.0g (15% scent)
-0.1g scale, glass jars, skin-safe absolutes/extracts only.
-Scent 7.5g, split 40/20/40:
-Heart 3.0g: tuberose absolute 1.7g, jasmine sambac absolute 1.3g.
-Middle 1.5g: coffee absolute 0.9g, cacao absolute 0.6g.
-Base 3.0g: vanilla absolute 1.6g, tonka bean absolute 0.8g, almond extract 0.6g.
-Alcohol 42.5g: perfumer's/190-proof grain, never rubbing alcohol.
-Flowers first, dark middle under, sweet base last; potent almond/tonka smallest.
-1. Jar A: 28.0g alcohol + base and middle. Cap, shake 1 min.
-2. Jar B: 14.5g alcohol + tuberose, jasmine sambac. Cap, shake 1 min.
-3. Seal both, dark/cool, 7 days; shake daily. Apart, flowers stay bright.
-4. Pour B into A, shake 1 min, cure dark 21 more days (28 total), shake often. If cloudy, filter, rest 2 days. Dark bottle, label date.
-Safety: flammable, away from flame. Patch test 1 spray, inner elbow, wait 24h; skip if itchy/red. Avoid broken skin, eyes, children. First wear 1-2 sprays.
+ENTRY = """Good Girl, rebuilt on a kitchen scale
+
+Make 100g at 12%: 12g cosmetic fragrance oils, 88g perfumer's alcohol. Tare one clean amber bottle on a 0.1g scale, then add in this order, checking the running total: vanilla 2.8g (2.8), tonka +1.6 (4.4), cacao +1.2 (5.6), tuberose +2.4 (8.0), jasmine sambac +1.8 (9.8), almond +1.2 (11.0), coffee +1.0 (12.0). The floral heart is tuberose and jasmine sambac; coffee and cacao sit in the middle; almond, tonka and vanilla form the base.
+
+Add 44g alcohol, cap, shake gently and rest 48 hours. Add the other 44g, label the date, then macerate four weeks in a cool dark cupboard, shaking once a week. Judge it on paper at weeks two and four, not day one. If it turns cloudy, chill overnight and coffee-filter once; a slight haze is fine.
+
+Patch-test diluted on inner elbow for 24 hours before wearing. Keep away from flame, eyes and broken skin, and stop if it itches. First spray should read white flowers over cocoa-coffee warmth, not dessert syrup.
 """
 
 
@@ -20,18 +14,19 @@ def write_entry():
     targets = []
     env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if env_dir:
-        targets.append(os.path.join(env_dir, "entry.txt"))
-    targets.append("/output/entry.txt")
-    targets.append(os.path.join("output", "entry.txt"))
-    for path in targets:
-        try:
-            folder = os.path.dirname(path)
-            if folder:
-                os.makedirs(folder, exist_ok=True)
-            with open(path, "w", encoding="utf-8") as fh:
-                fh.write(RECIPE)
-        except OSError:
+        targets.append(env_dir)
+    targets.extend(["/output", os.path.join(os.getcwd(), "output")])
+    seen = set()
+    for folder in targets:
+        if folder in seen:
             continue
+        seen.add(folder)
+        try:
+            os.makedirs(folder, exist_ok=True)
+            with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as fh:
+                fh.write(ENTRY)
+        except OSError:
+            pass
 
 
 if __name__ == "__main__":
